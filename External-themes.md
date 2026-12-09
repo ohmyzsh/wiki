@@ -1920,7 +1920,7 @@ One-line prompt: `[2:27:39] user@host:dir git:(branch) $`. Shows the 24-hour clo
 
 ## Synthwave
 
-![Synthwave theme preview](https://raw.githubusercontent.com/JimmyBoomBots3000/synthwave-zsh/main/synthwave-zsh.png)
+![Synthwave theme preview](https://github.com/JimmyBoomBots3000/synthwave-zsh/raw/67223d6ef58e6c71555f11c2b63e8f47dd8a0ae1/synthwave-git-clean.png)
 
 A two-line Oh My Zsh theme with sunset stripes, orange-to-magenta prompt arrows, a violet frame, and a bright cyan path. Uses 256 colors and standard Unicode characters; no Nerd Font or Powerline font is required.
 
