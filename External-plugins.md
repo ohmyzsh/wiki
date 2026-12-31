@@ -72,6 +72,10 @@ Unlike [themes](https://github.com/ohmyzsh/ohmyzsh/wiki/External-themes), there 
 
   Claude helpers at your prompt, built on the Claude Code CLI you already have logged in: `ask` for one-shot answers, `explain` to describe a command in plain English, `Ctrl+X` to rewrite a natural-language request on the command line into a shell command (you review it before pressing Enter), and `Alt+E` to explain the command you're typing without touching it. No dependencies beyond `zsh` and `claude`; every call runs with tools and MCP servers disabled, so it only returns text.
 
+- [zsh-atomcode](https://github.com/TheoCui-Saulcy/zsh-atomcode)
+
+  TAB completion for [AtomCode](https://github.com/atomgit-atomcode/atomcode), an open-source coding agent for the terminal. Completes subcommands, nested subcommands and options. The completion script comes from the installed `atomcode` and is refreshed in the background when a shell starts, so it matches your version. No aliases or key bindings.
+
 ### FUN
 
 - [Doge Say](https://github.com/txstc55/dogesay/blob/master/dogesay.plugin.zsh)
